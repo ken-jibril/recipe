@@ -1,0 +1,96 @@
+body {
+    background-color: rgb(250, 232, 221);
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* Recipe div  */
+.recipe {
+    background-color: white;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 8px;
+}
+img {
+    width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+/* preparation of the recipe */
+.preparation {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(250, 220, 250);
+    border-radius: 8px;
+    padding: 0;
+}
+.preparation h2 {
+    margin: 2px;
+    padding-right: 10px;
+    color: rgb(133, 7, 133);
+}
+.preparation ul {
+    line-height: 1.5;
+}
+.preparation ul li {
+    padding: 2px;
+}
+/* Ingredients of the recipe */
+.ingredients {
+    line-height: 1.5;
+    font-weight: bold;
+}
+.ingredients h2 {
+    color: rgb(138, 79, 3);
+}
+/* Instructions of the recipe */
+.instructions {
+    font-weight: 500;
+    line-height: 1.8;
+}
+.instructions h2 {
+    color: rgb(138, 79, 3);
+}
+/* .instructions ul {
+    /* color: rgb(138, 79, 3); 
+} */
+.instructions ul li {
+    padding: 10px;
+    color: rgb(138, 79, 3);
+}
+.bold {
+    font-weight: bolder;
+    display: inline-block;
+    color: black;
+}
+/* Nutritional values of the recipe */
+.nutrition {
+    margin: 0;
+    font-weight: bold;
+}
+.nutrition h2 {
+    color: rgb(138, 79, 3);
+}
+.nutrition p{
+    display: block;
+}
+span {
+    display: flex;
+    /* float: right; */
+    justify-content: center;
+    color: rgb(138, 79, 3);
+}
+/* Responsive Design */
+@media (min-width: 425px) {
+     .recipe {
+        width: 500px;
+     }
+}
